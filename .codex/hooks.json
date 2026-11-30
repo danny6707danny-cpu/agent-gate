@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "PostToolUse": [{
+      "matcher": "apply_patch",
+      "hooks": [{
+        "type": "command",
+        "command": "bash -c '\"$(git rev-parse --show-toplevel)/scripts/ruff_gate.sh\"'"
+      }]
+    }]
+  }
+}
